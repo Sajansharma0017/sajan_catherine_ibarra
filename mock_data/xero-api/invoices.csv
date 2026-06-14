@@ -1,0 +1,4 @@
+invoice_id,invoice_number,type,contact_id,contact_name,date,due_date,status,line_amount_types,sub_total,total_tax,total,amount_due,amount_paid,currency_code,reference
+x0000001-0000-0000-0000-000000000001,MS-WP3-014,ACCPAY,c1000001-0000-0000-0000-000000000001,Tyrrhenian Institute of Marine Sciences,2026-09-10,2026-10-10,AUTHORISED,Exclusive,4200.00,0.00,4200.00,4200.00,0.00,EUR,MedSeagrass WP3 field logistics
+x0000002-0000-0000-0000-000000000002,MS-WP3-013,ACCPAY,c1000002-0000-0000-0000-000000000002,Adriatic Dive Services,2026-08-22,2026-09-21,PAID,Exclusive,1800.00,0.00,1800.00,0.00,1800.00,EUR,Survey vessel charter
+x0000003-0000-0000-0000-000000000003,MS-WP3-012,ACCREC,c1000003-0000-0000-0000-000000000003,Croatian Science Foundation,2026-07-01,2026-07-31,PAID,Exclusive,46250.00,0.00,46250.00,0.00,46250.00,EUR,MedSeagrass Year 1 tranche

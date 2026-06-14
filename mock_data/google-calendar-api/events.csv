@@ -1,0 +1,5 @@
+id,calendar_id,summary,description,location,start,end,all_day,status,creator,organizer,recurrence,visibility
+evt-301,catherine.ibarra@gmail.com,Kornati POMN diving survey,Fall seagrass monitoring aboard R/V Jadran,Kornati Islands,2026-10-05T07:00:00+02:00,2026-10-09T18:00:00+02:00,false,confirmed,catherine.ibarra@gmail.com,catherine.ibarra@gmail.com,,default
+evt-302,catherine.ibarra@gmail.com,Mediterranean Marine Symposium - keynote,Seagrass ecosystem services keynote,Barcelona,2026-10-12T09:00:00+02:00,2026-10-15T18:00:00+02:00,false,confirmed,catherine.ibarra@gmail.com,catherine.ibarra@gmail.com,,default
+evt-303,catherine.ibarra@gmail.com,MedSeagrass consortium video call,Quarterly review with all partners,Zoom,2026-10-20T14:00:00+02:00,2026-10-20T15:30:00+02:00,false,confirmed,catherine.ibarra@gmail.com,catherine.ibarra@gmail.com,,default
+evt-304,catherine.ibarra@gmail.com,Dubrovnik EIA consulting,Coastal EIA field work - private client,Dubrovnik,2026-11-02T08:00:00+01:00,2026-11-04T17:00:00+01:00,false,confirmed,catherine.ibarra@gmail.com,catherine.ibarra@gmail.com,,default

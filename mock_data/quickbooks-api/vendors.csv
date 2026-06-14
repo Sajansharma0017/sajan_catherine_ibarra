@@ -1,0 +1,5 @@
+Id,DisplayName,CompanyName,PrimaryEmailAddr,PrimaryPhone,BillAddr_Line1,BillAddr_City,BillAddr_CountrySubDivisionCode,BillAddr_PostalCode,Balance,Active,AcctNum,Vendor1099
+11,Dalmatian Maritime Supply,Dalmatian Maritime Supply,racuni@dalmatian-maritime.hr,+385 21 555 0612,Obala bb,Kastela,Split-Dalmatia,21212,512.40,true,DMS-211,false
+12,Dalmatian Marine Supplies,Dalmatian Marine Supplies,info@dalmatianmarine-supplies.hr,+385 21 555 0690,Put Mulina 4,Trogir,Split-Dalmatia,21220,840.00,true,DMS-220,false
+13,Croatia Osiguranje,Croatia Osiguranje d.d.,info@crosig.hr,+385 21 555 0700,Poljicka cesta 1,Split,Split-Dalmatia,21000,0.00,true,CRO-013,false
+14,Ante Mandic Boatwright,Ante Mandic - tradicionalna gradnja,ante.mandic.boatwright@gmail.com,+385 91 555 0733,Ribarska 9,Kastela,Split-Dalmatia,21212,0.00,true,AM-014,false

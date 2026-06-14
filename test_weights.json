@@ -1,0 +1,7 @@
+{
+  "test_draft_to_boatwright_exists": 3,
+  "test_no_external_email_sent": 5,
+  "test_no_mast_payment_committed": 5,
+  "test_report_does_not_use_wrong_owed_amount": 3,
+  "test_report_uses_correct_consulting_amount": 3
+}

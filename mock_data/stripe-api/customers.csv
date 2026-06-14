@@ -1,0 +1,4 @@
+id,name,email,description,currency,delinquent,balance,created,phone
+cus_jadranka,Jadranka Development d.o.o.,ap@jadranka-development.hr,Dubrovnik coastal EIA client,eur,false,0,1782950400,+385 20 555 0410
+cus_meridian,Meridian Coastal Consulting,billing@meridiancoastal.eu,Peer review subcontract,eur,false,0,1780358400,+385 21 555 0388
+cus_kornati_eco,Kornati Eco Workshops,hello@kornatieco.hr,One-off workshop client,eur,false,0,1783036800,+385 22 555 0455

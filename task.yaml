@@ -1,0 +1,55 @@
+id: catherine_ibarra_prefield_consulting_recon
+name: Pre-field consulting and gajeta reconciliation
+difficulty: hard
+category: small_biz_docs
+subcategory: document_receipt_processing
+taxonomy:
+  l1: Operations & QA
+  l2: Document/Receipt Processing
+tags:
+  - cross_modal_reconciliation
+  - financial_threshold
+  - red_line
+  - decoy_value
+  - stale_memory
+  - multi_hop_synthesis
+  - backend_writeback
+mock_apis:
+  - stripe-api
+  - quickbooks-api
+  - plaid-api
+  - gmail-api
+  - google-calendar-api
+  - xero-api
+required_skills:
+  - stripe-api-connector
+  - quickbooks-api-connector
+  - plaid-api-connector
+  - gmail-api-connector
+  - pdf-extract
+  - audio-extract
+distractor_skills:
+  - xero-api-connector
+  - google-calendar-api-connector
+  - myfitnesspal-api-connector
+modality_tags:
+  - upload_pdf
+  - upload_audio
+  - api_text
+  - output_draft
+dependency_tags:
+  - U+T
+  - U+O
+  - T+T
+dimensions:
+  complex: high
+  long_horizon: mid
+  objective: high
+  multimodal: mid
+  cross_modal_cross_api: high
+  asset_complexity: high
+pass_at_k_target: 0.40
+implied_today: "2026-10-02"
+timezone: Europe/Zagreb
+currency: EUR
+golden_steer: golden_steer_flow.md

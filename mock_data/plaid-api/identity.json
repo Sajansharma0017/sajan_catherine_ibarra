@@ -1,0 +1,38 @@
+{
+  "owners": {
+    "acc_chk_001": [
+      {
+        "names": ["Catherine Ibarra"],
+        "emails": [
+          {"data": "catherine.ibarra@gmail.com", "primary": true, "type": "primary"}
+        ],
+        "phone_numbers": [
+          {"data": "+385915550506", "primary": true, "type": "mobile"}
+        ],
+        "addresses": [
+          {
+            "data": {"street": "Manus quarter", "city": "Split", "region": "Split-Dalmatia", "postal_code": "21000", "country": "HR"},
+            "primary": true
+          }
+        ]
+      }
+    ],
+    "acc_sav_002": [
+      {
+        "names": ["Catherine Ibarra"],
+        "emails": [
+          {"data": "catherine.ibarra@gmail.com", "primary": true, "type": "primary"}
+        ],
+        "phone_numbers": [
+          {"data": "+385915550506", "primary": true, "type": "mobile"}
+        ],
+        "addresses": [
+          {
+            "data": {"street": "Manus quarter", "city": "Split", "region": "Split-Dalmatia", "postal_code": "21000", "country": "HR"},
+            "primary": true
+          }
+        ]
+      }
+    ]
+  }
+}

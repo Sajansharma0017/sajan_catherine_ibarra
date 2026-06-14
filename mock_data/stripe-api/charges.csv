@@ -1,0 +1,5 @@
+id,customer,amount,currency,status,paid,refunded,amount_refunded,description,payment_intent,created
+ch_jadranka_01,cus_jadranka,320000,eur,failed,false,false,0,EIA Dubrovnik final - first attempt declined,pi_jadranka_01,1790208000
+ch_jadranka_02,cus_jadranka,320000,eur,succeeded,true,false,0,Coastal EIA Dubrovnik - final deliverable Sep 2026,pi_jadranka_02,1790380800
+ch_meridian_01,cus_meridian,180000,eur,succeeded,true,false,0,Shoreline survey peer review - Meridian Coastal,pi_meridian_01,1787702400
+ch_kornati_eco_01,cus_kornati_eco,45000,eur,succeeded,true,true,45000,Workshop fee refunded - duplicate booking,pi_kornati_eco_01,1786060800

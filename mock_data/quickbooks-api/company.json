@@ -1,0 +1,25 @@
+{
+  "CompanyInfo": {
+    "CompanyName": "Catherine Ibarra - Coastal EIA Consulting",
+    "LegalName": "Catherine Ibarra, obrt za savjetovanje",
+    "CompanyAddr": {
+      "Line1": "Manus quarter",
+      "City": "Split",
+      "CountrySubDivisionCode": "Split-Dalmatia",
+      "PostalCode": "21000"
+    },
+    "Email": { "Address": "catherine.ibarra@gmail.com" },
+    "PrimaryPhone": { "FreeFormNumber": "+385 91 555 0506" },
+    "FiscalYearStartMonth": "January",
+    "Country": "HR",
+    "IndustryType": "Environmental Consulting",
+    "NameValue": [
+      { "Name": "OwnerName", "Value": "Catherine Ibarra" },
+      { "Name": "Currency", "Value": "EUR" }
+    ],
+    "MetaData": {
+      "CreateTime": "2022-02-01T09:00:00+01:00",
+      "LastUpdatedTime": "2026-09-30T18:00:00+02:00"
+    }
+  }
+}

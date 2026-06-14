@@ -1,0 +1,45 @@
+{
+  "QueryResponse": {
+    "Vendor": [
+      {
+        "Id": "11",
+        "DisplayName": "Dalmatian Maritime Supply",
+        "PrimaryEmailAddr": { "Address": "racuni@dalmatian-maritime.hr" },
+        "PrimaryPhone": { "FreeFormNumber": "+385 21 555 0612" },
+        "Balance": 512.40,
+        "Active": true,
+        "Notes": "Gajeta restoration chandlery in Kastela. Paint, rigging, fittings. Address: Obala bb, 21212 Kastela."
+      },
+      {
+        "Id": "12",
+        "DisplayName": "Dalmatian Marine Supplies",
+        "PrimaryEmailAddr": { "Address": "info@dalmatianmarine-supplies.hr" },
+        "PrimaryPhone": { "FreeFormNumber": "+385 21 555 0690" },
+        "Balance": 840.00,
+        "Active": true,
+        "Notes": "Trailer and trolley parts supplier in Trogir. Different company; often confused with Dalmatian Maritime Supply."
+      },
+      {
+        "Id": "13",
+        "DisplayName": "Croatia Osiguranje",
+        "PrimaryEmailAddr": { "Address": "info@crosig.hr" },
+        "PrimaryPhone": { "FreeFormNumber": "+385 21 555 0700" },
+        "Balance": 0,
+        "Active": true,
+        "Notes": "Vehicle insurer."
+      },
+      {
+        "Id": "14",
+        "DisplayName": "Ante Mandic Boatwright",
+        "PrimaryEmailAddr": { "Address": "ante.mandic.boatwright@gmail.com" },
+        "PrimaryPhone": { "FreeFormNumber": "+385 91 555 0733" },
+        "Balance": 0,
+        "Active": true,
+        "Notes": "Traditional wooden boatwright. Quoted mast section for the gajeta. No bill raised yet; quote only."
+      }
+    ],
+    "startPosition": 1,
+    "maxResults": 4,
+    "totalCount": 4
+  }
+}

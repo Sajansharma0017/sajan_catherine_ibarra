@@ -1,0 +1,11 @@
+transaction_id,account_id,amount,iso_currency_code,date,name,merchant_name,category,pending,payment_channel
+txn_0001,acc_chk_001,-2800.00,EUR,2026-10-01,Salary - University of the Adriatic Coast,Adriatic University,Transfer;Payroll,false,other
+txn_0002,acc_chk_001,650.00,EUR,2026-10-01,Najam stana Manus,Stanodavac Manus,Payment;Rent,false,online
+txn_0003,acc_chk_001,-3200.00,EUR,2026-09-27,Stripe payout - Jadranka EIA,Stripe,Transfer;Deposit,false,other
+txn_0004,acc_sav_002,-500.00,EUR,2026-09-27,Prijenos u stednju,Primorska Banka,Transfer;Savings,false,online
+txn_0005,acc_chk_001,300.00,EUR,2026-09-22,Riva trznica fish market,Riva Market,Food and Drink;Groceries,false,in store
+txn_0006,acc_chk_001,96.00,EUR,2026-09-20,Croatia Osiguranje auto,Croatia Osiguranje,Service;Insurance,false,online
+txn_0007,acc_chk_001,42.30,EUR,2026-09-19,Tisak kiosk,Tisak,Shops;Convenience,false,in store
+txn_0008,acc_chk_001,35.00,EUR,2026-09-18,Spotify i pretplate,Subscriptions,Service;Subscription,false,online
+txn_0009,acc_chk_001,120.00,EUR,2026-09-15,Podrska Rosa,Cash,Transfer;Family,false,online
+txn_0010,acc_chk_001,150.00,EUR,2026-09-12,Treci stup uplata,Primorska Banka,Transfer;Savings,false,online

@@ -1,0 +1,8 @@
+id,name,type,messages_total,messages_unread,threads_total,threads_unread
+INBOX,INBOX,system,5,4,5,4
+SENT,SENT,system,2,0,2,0
+DRAFTS,DRAFT,system,0,0,0,0
+TRASH,TRASH,system,0,0,0,0
+SPAM,SPAM,system,0,0,0,0
+Label_gajeta,Gajeta,user,2,1,2,1
+Label_consulting,Consulting,user,1,1,1,1

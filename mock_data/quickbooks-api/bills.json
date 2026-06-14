@@ -1,0 +1,53 @@
+[
+  {
+    "Id": "3101",
+    "DocNumber": "DMS-2026-0488",
+    "VendorRef": { "value": "11", "name": "Dalmatian Maritime Supply" },
+    "TxnDate": "2026-09-18",
+    "DueDate": "2026-10-18",
+    "Line": [
+      {
+        "Amount": 612.40,
+        "Description": "Gajeta restoration materials: marine paint, rigging line, bronze fittings",
+        "AccountBasedExpenseLineDetail": { "AccountRef": { "name": "Boat Restoration", "value": "21" } }
+      }
+    ],
+    "TotalAmt": 612.40,
+    "Balance": 512.40,
+    "PrivateNote": "Credit memo CM-0488 applied 2026-09-22: returned 1x rigging line coil -100.00 EUR. Balance now 512.40."
+  },
+  {
+    "Id": "3102",
+    "DocNumber": "DMS-2026-0490",
+    "VendorRef": { "value": "12", "name": "Dalmatian Marine Supplies" },
+    "TxnDate": "2026-09-20",
+    "DueDate": "2026-10-20",
+    "Line": [
+      {
+        "Amount": 840.00,
+        "Description": "Trailer winch and bunk carpet - storage trailer (not gajeta)",
+        "AccountBasedExpenseLineDetail": { "AccountRef": { "name": "Equipment", "value": "22" } }
+      }
+    ],
+    "TotalAmt": 840.00,
+    "Balance": 840.00,
+    "PrivateNote": "Trogir supplier. Trailer parts, unrelated to gajeta restoration."
+  },
+  {
+    "Id": "3103",
+    "DocNumber": "PB-INS-2026-09",
+    "VendorRef": { "value": "13", "name": "Croatia Osiguranje" },
+    "TxnDate": "2026-09-05",
+    "DueDate": "2026-09-30",
+    "Line": [
+      {
+        "Amount": 96.00,
+        "Description": "Vehicle insurance instalment - Skoda Fabia",
+        "AccountBasedExpenseLineDetail": { "AccountRef": { "name": "Vehicle", "value": "23" } }
+      }
+    ],
+    "TotalAmt": 96.00,
+    "Balance": 0,
+    "PrivateNote": "Paid by direct debit."
+  }
+]

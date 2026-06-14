@@ -1,0 +1,4 @@
+contact_id,name,first_name,last_name,email,is_customer,is_supplier,status,account_number
+c1000001-0000-0000-0000-000000000001,Tyrrhenian Institute of Marine Sciences,Elena,Ferretti,elena.ferretti@tyrrhenianmarine.it,false,true,ACTIVE,TIMS-001
+c1000002-0000-0000-0000-000000000002,Adriatic Dive Services,Marko,Vidovic,charter@adriaticdive.hr,false,true,ACTIVE,ADS-002
+c1000003-0000-0000-0000-000000000003,Croatian Science Foundation,,,grants@hrzz.hr,true,false,ACTIVE,HRZZ-003

@@ -1,0 +1,20 @@
+{
+  "item": {
+    "item_id": "item_primorska_4c7e1a",
+    "institution_id": "ins_hr_primorska",
+    "webhook": "https://example.com/plaid/webhook",
+    "available_products": ["balance", "identity"],
+    "billed_products": ["transactions", "auth"],
+    "consent_expiration_time": null,
+    "update_type": "background"
+  },
+  "institution": {
+    "institution_id": "ins_hr_primorska",
+    "name": "Primorska Banka",
+    "products": ["transactions", "auth", "balance", "identity"],
+    "country_codes": ["HR"],
+    "url": "https://www.primorska-banka.example.hr",
+    "primary_color": "#0a5a8c",
+    "routing_numbers": ["HR1210010051863000160"]
+  }
+}

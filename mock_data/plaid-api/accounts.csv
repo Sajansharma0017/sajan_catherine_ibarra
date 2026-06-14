@@ -1,0 +1,5 @@
+account_id,name,official_name,mask,type,subtype,available,current,limit,iso_currency_code
+acc_chk_001,Tekuci racun,Primorska Banka Tekuci racun,0506,depository,checking,3940.00,3940.00,,EUR
+acc_sav_002,Stednja - stan,Primorska Banka Stambena stednja,1980,depository,savings,22150.00,22150.00,,EUR
+acc_pen_003,Treci stup,Primorska Banka Dobrovoljni mirovinski fond,3007,depository,savings,18000.00,18000.00,,EUR
+acc_crd_004,Visa kartica,Primorska Banka Visa,7741,credit,credit card,2600.00,400.00,3000.00,EUR
